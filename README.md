@@ -1,1 +1,1 @@
-# Minimum-Loss-algo
+# Minimum-Loss-algo The function sorts house prices but keeps track of their original indices to ensure the house was bought before being sold. It then finds the smallest positive difference (loss) between two valid prices where the higher price came earlier.
